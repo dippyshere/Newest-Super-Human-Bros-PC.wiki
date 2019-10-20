@@ -1,0 +1,1 @@
+W or Space to jump, or jump from a trampoline. Shift to sprint, A and D to move left and right respectively. Up arrow to make 2nd player jump, left and right arrows to move the 2nd player left and right.
